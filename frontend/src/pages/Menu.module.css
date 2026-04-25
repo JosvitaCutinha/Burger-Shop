@@ -1,0 +1,57 @@
+.page { min-height: 100vh; padding-bottom: 4rem; background: #0f0f0f; }
+
+.header {
+  position: relative;
+  text-align: center;
+  padding: 4rem 2rem;
+  background-size: cover;
+  background-position: center 40%;
+  overflow: hidden;
+}
+
+.headerOverlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to bottom, rgba(0,0,0,0.6) 0%, rgba(0,0,0,0.78) 100%);
+}
+
+.headerContent {
+  position: relative;
+  z-index: 1;
+}
+
+.headerTag {
+  font-size: 0.75rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: #f5a623;
+  font-weight: 700;
+  margin: 0 0 0.4rem;
+}
+
+.headerTitle {
+  font-size: clamp(2.5rem, 7vw, 5rem);
+  font-weight: 900;
+  color: #f5a623;
+  margin: 0 0 0.4rem;
+  line-height: 1;
+  text-shadow: 0 4px 24px rgba(245,166,35,0.3);
+}
+
+.headerSub {
+  color: #ccc;
+  font-size: 0.95rem;
+  margin: 0;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1.5rem;
+  max-width: 1200px;
+  margin: 2.5rem auto;
+  padding: 0 1.5rem;
+}
+
+.status { text-align: center; padding: 3rem; color: #666; font-size: 1rem; }
+.error  { text-align: center; padding: 3rem; color: #e74c3c; font-size: 1rem; }
